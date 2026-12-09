@@ -1,2 +1,34 @@
-# SaveIt-Downloads
-SaveIt — aplikasi pengelolaan keuangan pribadi. Website, panduan, dan unduhan resmi.
+# SaveIt — atur keuanganmu dengan lebih rapi
+
+SaveIt membantu mencatat pemasukan dan pengeluaran, mengatur anggaran, serta memantau tujuan tabungan dalam satu aplikasi.
+
+[**Buka SaveIt di website**](https://saveit.stvnnsaa.my.id)
+
+## Fitur
+
+- Catat pemasukan dan pengeluaran, lalu lihat riwayat transaksinya.
+- Atur anggaran bulanan dan pantau pemakaiannya.
+- Buat target tabungan dan catat setoran atau penarikan.
+- Lihat ringkasan serta insight keuangan.
+- Ekspor atau impor transaksi dalam format CSV.
+- Gunakan melalui browser atau tambahkan website sebagai PWA.
+
+## Akses website
+
+Kunjungi [saveit.stvnnsaa.my.id](https://saveit.stvnnsaa.my.id). Untuk memasang sebagai aplikasi, pilih **Install app** atau **Tambahkan ke layar utama** dari menu browser yang mendukung PWA.
+
+## Unduhan
+
+Rilis Android untuk publik **belum tersedia**. APK yang ada sekarang adalah build debug untuk pengujian, bukan versi yang disarankan untuk penggunaan umum. Jika sudah ada build rilis resmi, unduhan akan dipasang di halaman [GitHub Releases](https://github.com/stevensaa-re/SaveIt-Downloads/releases).
+
+Aplikasi Windows yang tersedia adalah panel admin dan tidak ditujukan untuk pengguna umum.
+
+## Data dan privasi
+
+Data akun dan keuangan disimpan melalui Firebase/Cloud Firestore layanan SaveIt. Repository ini hanya berisi informasi aplikasi—bukan database, backup, atau data keuangan pengguna. Baca [Kebijakan Privasi](https://saveit.stvnnsaa.my.id/privacy.html) dan [Ketentuan](https://saveit.stvnnsaa.my.id/terms.html).
+
+## Panduan
+
+Lihat [panduan penggunaan SaveIt](https://saveit.stvnnsaa.my.id/how-to-use.html).
+
+Dikembangkan oleh ZeroMind Project bersama STN Project Reborn.
