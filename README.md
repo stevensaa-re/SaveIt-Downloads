@@ -19,7 +19,11 @@ Kunjungi [saveit.stvnnsaa.my.id](https://saveit.stvnnsaa.my.id). Untuk memasang 
 
 ## Unduhan
 
-Rilis Android untuk publik **belum tersedia**. APK yang ada sekarang adalah build debug untuk pengujian, bukan versi yang disarankan untuk penggunaan umum. Jika sudah ada build rilis resmi, unduhan akan dipasang di halaman [GitHub Releases](https://github.com/stevensaa-re/SaveIt-Downloads/releases).
+- [**Unduh SaveIt Android 1.0.0 (APK)**](https://github.com/stevensaa-re/SaveIt-Downloads/releases/download/v1.0.0/SaveIt-Android-v1.0.0.apk)
+- [Lihat semua rilis](https://github.com/stevensaa-re/SaveIt-Downloads/releases)
+- [Baca changelog](https://github.com/stevensaa-re/SaveIt-Downloads/blob/main/CHANGELOG.md)
+
+APK bertanda tangan ini memerlukan Android 8 (API 26) atau lebih baru dan menargetkan API 36. Build serta tanda tangan APK sudah diverifikasi, tetapi belum diuji pada perangkat fisik. Login Google tidak tersedia di dalam WebView; gunakan email/password atau buka SaveIt di browser.
 
 Aplikasi Windows yang tersedia adalah panel admin dan tidak ditujukan untuk pengguna umum.
 
